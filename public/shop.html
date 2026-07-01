@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop — Tab &amp; Tin</title>
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/shop.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="/" class="brand"><span class="tab"></span> TAB &amp; TIN</a>
+    <div class="nav-links">
+      <a href="/index.html">Home</a>
+      <a href="/shop.html" class="active">Shop</a>
+      <a href="/admin.html">Admin</a>
+    </div>
+    <button class="cart-btn" id="cartOpenBtn">
+      Bag <span class="cart-count">0</span>
+    </button>
+  </div>
+</nav>
+
+<section class="shop-hero">
+  <div class="wrap">
+    <div class="eyebrow">The full lineup</div>
+    <h1>Twelve cans. Twelve pins.</h1>
+    <p>Every design below is hanging exactly where it would in our workshop — on the pegboard. Hover a pin to tilt it, and tap + Add to drop it in your bag.</p>
+  </div>
+</section>
+
+<div class="filter-bar">
+  <div class="wrap">
+    <div class="filter-tags" id="filterTags"></div>
+    <input type="text" class="search-box" id="searchBox" placeholder="Search a colorway...">
+  </div>
+</div>
+
+<section class="pegboard">
+  <div class="wrap">
+    <div class="pin-grid" id="pinGrid"></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap" style="display:flex; justify-content:space-between; width:100%;">
+    <span>© 2026 Tab &amp; Tin — made from what was already yours.</span>
+    <span>Free pickup, or ₹40 delivery in Hyderabad.</span>
+  </div>
+</footer>
+
+<!-- Cart drawer -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-head">
+    <span>Your Bag</span>
+    <button class="cart-close" id="cartCloseBtn">&times;</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+    <div class="cart-total"><span>Total</span><span id="cartTotal">₹0</span></div>
+    <button class="btn btn-red" id="checkoutBtn" style="width:100%; justify-content:center;">Checkout</button>
+  </div>
+</aside>
+
+<script src="/js/cart.js"></script>
+<script src="/js/shop.js"></script>
+</body>
+</html>

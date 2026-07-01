@@ -1,0 +1,134 @@
+[
+  {
+    "id": "cherry-crush",
+    "name": "Cherry Crush Red",
+    "family": "Cola",
+    "price": 249,
+    "stock": 34,
+    "tag": "Bestseller",
+    "colorway": "#C41E2A",
+    "image": "/images/pins/cherry-crush.svg",
+    "description": "The one that started it all. Cut from a genuine post-consumer cola can, hand-shaped and lacquered so it never rusts on your bag."
+  },
+  {
+    "id": "arctic-silver",
+    "name": "Arctic Silver",
+    "family": "Cola",
+    "price": 249,
+    "stock": 21,
+    "tag": "New",
+    "colorway": "#9CA3AB",
+    "image": "/images/pins/arctic-silver.svg",
+    "description": "Brushed aluminium tone with a matte finish. Pairs with literally everything, which is exactly why it's already selling out."
+  },
+  {
+    "id": "lime-fizz",
+    "name": "Lime Fizz Green",
+    "family": "Citrus",
+    "price": 229,
+    "stock": 40,
+    "tag": "",
+    "colorway": "#4C9A4A",
+    "image": "/images/pins/lime-fizz.svg",
+    "description": "Sharp lemon-lime green, cut from cans we source in bulk from campus recycling drives."
+  },
+  {
+    "id": "citrus-burst",
+    "name": "Citrus Burst Orange",
+    "family": "Citrus",
+    "price": 229,
+    "stock": 18,
+    "tag": "",
+    "colorway": "#E8801E",
+    "image": "/images/pins/citrus-burst.svg",
+    "description": "Warm orange with a hand-polished rim. Every unit has a slightly unique dent pattern - no two are identical."
+  },
+  {
+    "id": "blue-wave",
+    "name": "Blue Wave Cola",
+    "family": "Cola",
+    "price": 249,
+    "stock": 9,
+    "tag": "Limited",
+    "colorway": "#1E5FA8",
+    "image": "/images/pins/blue-wave.svg",
+    "description": "A short-batch colorway from a limited can run. Once these 9 are gone, this one's retired for good."
+  },
+  {
+    "id": "grape-storm",
+    "name": "Grape Storm Purple",
+    "family": "Fruit",
+    "price": 239,
+    "stock": 26,
+    "tag": "",
+    "colorway": "#6A3E8C",
+    "image": "/images/pins/grape-storm.svg",
+    "description": "Deep violet with a subtle metallic sheen that shifts under light."
+  },
+  {
+    "id": "root-rust",
+    "name": "Root & Rust Brown",
+    "family": "Classic",
+    "price": 239,
+    "stock": 15,
+    "tag": "",
+    "colorway": "#5A3524",
+    "image": "/images/pins/root-rust.svg",
+    "description": "Earthy root beer brown with a copper-toned rim - our most-requested colorway for jacket collars."
+  },
+  {
+    "id": "claw-energy",
+    "name": "Claw Energy Black",
+    "family": "Energy",
+    "price": 269,
+    "stock": 30,
+    "tag": "Bestseller",
+    "colorway": "#1A1A1A",
+    "image": "/images/pins/claw-energy.svg",
+    "description": "Matte black base cut from energy drink cans, with a gold foil label for contrast."
+  },
+  {
+    "id": "wings-blue",
+    "name": "Wings Silver Blue",
+    "family": "Energy",
+    "price": 269,
+    "stock": 22,
+    "tag": "",
+    "colorway": "#1E5FA8",
+    "image": "/images/pins/wings-blue.svg",
+    "description": "Cool blue with a chrome edge, built for backpacks and gym bags that see daily wear."
+  },
+  {
+    "id": "ginger-zing",
+    "name": "Ginger Zing Gold",
+    "family": "Classic",
+    "price": 229,
+    "stock": 33,
+    "tag": "",
+    "colorway": "#D9A21B",
+    "image": "/images/pins/ginger-zing.svg",
+    "description": "Warm gold tone, one of our lighter-weight pins thanks to the thinner ginger-ale can stock."
+  },
+  {
+    "id": "neon-dew",
+    "name": "Neon Dew",
+    "family": "Citrus",
+    "price": 239,
+    "stock": 12,
+    "tag": "New",
+    "colorway": "#9ACD32",
+    "image": "/images/pins/neon-dew.svg",
+    "description": "Electric yellow-green, easily our loudest pin. Made for the bag you want people to notice."
+  },
+  {
+    "id": "cream-soda",
+    "name": "Cream Soda Cream",
+    "family": "Classic",
+    "price": 229,
+    "stock": 28,
+    "tag": "",
+    "colorway": "#F0E4C8",
+    "image": "/images/pins/cream-soda.svg",
+    "description": "Soft cream base with warm brown text - the quiet, understated one in the lineup."
+  }
+]

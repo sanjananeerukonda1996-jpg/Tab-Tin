@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin — Tab &amp; Tin</title>
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="wrap">
+    <a href="/" class="brand"><span class="tab"></span> TAB &amp; TIN</a>
+    <div class="nav-links">
+      <a href="/index.html">Home</a>
+      <a href="/shop.html">Shop</a>
+      <a href="/admin.html" class="active">Admin</a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap admin-wrap">
+  <div class="admin-head">
+    <h1>Workshop Admin</h1>
+  </div>
+
+  <div class="admin-tabs">
+    <button class="admin-tab active" data-tab="products">Products</button>
+    <button class="admin-tab" data-tab="orders">Orders</button>
+  </div>
+
+  <div class="admin-panel active" id="panel-products">
+    <h3 id="formTitle">Add a new pin</h3>
+    <form class="product-form" id="productForm">
+      <div>
+        <label>Name</label>
+        <input type="text" name="name" required placeholder="e.g. Mango Punch Yellow">
+      </div>
+      <div>
+        <label>Family</label>
+        <select name="family">
+          <option>Cola</option>
+          <option>Citrus</option>
+          <option>Fruit</option>
+          <option>Classic</option>
+          <option>Energy</option>
+        </select>
+      </div>
+      <div>
+        <label>Price (₹)</label>
+        <input type="number" name="price" required min="0">
+      </div>
+      <div>
+        <label>Stock</label>
+        <input type="number" name="stock" min="0" value="20">
+      </div>
+      <div>
+        <label>Tag (optional)</label>
+        <input type="text" name="tag" placeholder="New / Bestseller / Limited">
+      </div>
+      <div>
+        <label>Colorway (hex)</label>
+        <input type="text" name="colorway" value="#C41E2A">
+      </div>
+      <div class="full">
+        <label>Image path</label>
+        <input type="text" name="image" placeholder="/images/pins/cherry-crush.svg">
+      </div>
+      <div class="full">
+        <label>Description</label>
+        <textarea name="description" placeholder="Short description shown to shoppers"></textarea>
+      </div>
+      <div class="full" style="display:flex; gap:10px;">
+        <button type="submit" class="btn btn-red">Save pin</button>
+        <button type="button" class="btn btn-outline" id="resetFormBtn">Clear form</button>
+      </div>
+    </form>
+
+    <table class="admin-table">
+      <thead>
+        <tr><th>Img</th><th>Name</th><th>Family</th><th>Price</th><th>Stock</th><th>Tag</th><th>Actions</th></tr>
+      </thead>
+      <tbody id="productRows"></tbody>
+    </table>
+  </div>
+
+  <div class="admin-panel" id="panel-orders">
+    <table class="admin-table">
+      <thead>
+        <tr><th>Order ID</th><th>Customer</th><th>Items</th><th>Total</th><th>Placed</th></tr>
+      </thead>
+      <tbody id="orderRows"></tbody>
+    </table>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="/js/admin.js"></script>
+</body>
+</html>
